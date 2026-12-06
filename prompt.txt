@@ -1,0 +1,1 @@
+Build + submit R1 make.fun u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be ("The Friday Ship Lie-Off", $2 total, top 6 dibayar: 1st $0.69, 2nd $0.48, 3rd $0.33, 4th $0.23, 5th $0.16, 6th $0.11; FREE; opensAt 6 Des 23:00 WIB — sudah lewat saat cron ini jalan, jadi JANGAN build sebelum opensAt terlewati; deadline 7 Des 23:00 WIB).
